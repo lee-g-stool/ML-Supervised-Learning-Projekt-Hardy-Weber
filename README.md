@@ -28,6 +28,7 @@ personality-type-predictor/
    \`\`\`bash  
    git clone  https://github.com/lee-g-stool/ML-Supervised-Learning-Projekt-Hardy-Weber.git  
    cd ML-Supervised-Learning-Projekt-Hardy-Weber
+   run python.exe -m pip install --upgrade
    \`\`\`
 
 2\. Create and activate a virtual environment and install the required dependencies:(Python 3.11 recommended):  
