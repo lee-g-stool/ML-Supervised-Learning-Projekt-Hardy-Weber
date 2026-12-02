@@ -26,23 +26,22 @@ personality-type-predictor/
 
 1\. Clone this repository and navigate into the project root folder:  
    \`\`\`bash  
-   git clone \<YOUR\_GITHUB\_REPO\_URL\>  
-   cd personality-type-predictor  
+   git clone  https://github.com/lee-g-stool/ML-Supervised-Learning-Projekt-Hardy-Weber.git  
+   cd ML-Supervised-Learning-Projekt-Hardy-Weber
    \`\`\`
 
-2\. Create and activate a virtual environment (Python 3.11 recommended):  
-   \`\`\`bash  
-   python \-m venv .venv  
-   \# macOS / Linux:  
-   source .venv/bin/activate  
+2\. Create and activate a virtual environment and install the required dependencies:(Python 3.11 recommended):  
+  
    \# Windows:  
-   .venv\\Scripts\\activate  
+   python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt 
    \`\`\`
 
-3\. Install the required dependencies:  
-   \`\`\`bash  
-   pip install \-r requirements.txt  
-   \`\`\`
+VERY IMPORTANT
+make sure that you really are running the correct kernel 3.11.9
+for example: (your path) \.venv\Scripts\python.exe
+if mlflow does not start you are running the wrong kernel (anyway what your IDE as kernel shows, in this case select "another kernel" and choose (your path) \.venv\Scripts\python.exe)
 
 \#\# How to Reproduce
 
